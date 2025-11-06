@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Me - Saifullah Asif</title>
+    <link rel="stylesheet" href="three.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+    <style>
+        .social-icon-link {
+            transition: transform 0.2s;
+            color: #333; 
+            text-decoration: none;
+        }
+        .social-icon-link:hover {
+            transform: scale(1.15);
+        }
+        /* Custom color for Codeforces - using a bright blue/cyan */
+        .codeforces-color {
+            color: #008080; 
+        }
+    </style>
+</head>
+<body class="bg-light">
+
+    <div class="container py-5">
+        <h1 class="text-center display-4 mb-4">Get In Touch</h1>
+        <p class="text-center lead text-muted mb-5">
+            I'm open to connections regarding programming, projects, or general inquiries.
+        </p>
+
+        <div class="row justify-content-center">
+            
+            <div class="col-md-4 mb-4">
+                <div class="card border-0 shadow-sm text-center p-4 h-100">
+                    <i class="bi bi-envelope-fill text-primary display-4 mb-3"></i>
+                    <h5 class="card-title">Gmail</h5>
+                    <p class="card-text text-break">saifullahasif2@gmail.com</p>
+                    <a href="mailto:saifullahasif2@gmail.com" class="btn btn-outline-primary btn-sm mt-2">Send Mail</a>
+                </div>
+            </div>
+
+            <div class="col-md-4 mb-4">
+                <div class="card border-0 shadow-sm text-center p-4 h-100">
+                    <i class="bi bi-geo-alt-fill text-success display-4 mb-3"></i>
+                    <h5 class="card-title">Location</h5>
+                    <p class="card-text">Kotbari, Cumilla, Bangladesh</p>
+                    <a href="#" class="btn btn-outline-success btn-sm mt-2">View Location (Placeholder)</a>
+                </div>
+            </div>
+            
+            <div class="col-lg-8 col-md-10 mt-5">
+                <div class="card border-0 shadow p-4">
+                    <h4 class="text-center mb-4">Send a Report or Comment</h4>
+                    
+                    <form action="submit_report.php" method="POST">
+                        
+                        <div class="mb-3">
+                            <label for="reportName" class="form-label">Your Name</label>
+                            <input type="text" class="form-control" id="reportName" name="user_name" 
+                                placeholder="Enter your name" required>
+                        </div>
+                        
+                        <div class="mb-3">
+                            <label for="reportEmail" class="form-label">Email Address</label>
+                            <input type="email" class="form-control" id="reportEmail" name="user_email" 
+                                placeholder="Enter your email" required>
+                        </div>
+                        
+                        <div class="mb-3">
+                            <label for="reportComment" class="form-label">Comment / Report Details</label>
+                            <textarea class="form-control" id="reportComment" name="user_comment" rows="5" 
+                                placeholder="Enter your comment or detailed report here..." required></textarea>
+                        </div>
+                        
+                        <div class="d-grid">
+                            <button type="submit" class="btn btn-danger">Submit Report / Comment</button>
+                        </div>
+                        
+                    </form>
+                </div>
+            </div>
+            <div class="col-12 mt-5">
+                <h4 class="text-center mb-4">Connect with Me Online</h4>
+                <div class="d-flex justify-content-center gap-5 fs-1">
+                    
+                    <a href="https://www.facebook.com/saifullah.asif.927" target="_blank" class="social-icon-link" style="color: #1877F2;" title="Facebook Profile"><i class="bi bi-facebook"></i></a>
+                    
+                    <a href="https://www.instagram.com/saifullah.asif.927/" target="_blank" class="social-icon-link" style="color: #E4405F;" title="Instagram Profile"><i class="bi bi-instagram"></i></a>
+                    
+                    <a href="https://codeforces.com/profile/saifullahasif2" target="_blank" class="social-icon-link codeforces-color" title="Codeforces Profile"><i class="bi bi-code-slash"></i></a>
+                    
+                    <a href="https://github.com/xasifx/job_5" target="_blank" class="social-icon-link" style="color: #333;" title="GitHub Repository"><i class="bi bi-github"></i></a>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</body>
+</html>
